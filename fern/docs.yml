@@ -66,9 +66,6 @@ navigation:
             icon: fa-solid fa-swatchbook
       - section: Chat
         contents:
-          - page: Creating images
-            path: docs/pages/chat/create-image.mdx
-            icon: fa-solid fa-image
           - page: Multi-model chat
             path: docs/pages/chat/multi-model-chat.mdx
             icon: fa-solid fa-table-columns
@@ -123,6 +120,14 @@ navigation:
           - page: Long context notice
             path: docs/pages/chat/long-context-notice.mdx
             icon: fa-solid fa-triangle-exclamation
+      - section: Images
+        contents:
+          - page: Image studio
+            path: docs/pages/images/image-studio.mdx
+            icon: fa-solid fa-palette
+          - page: Creating images in chat
+            path: docs/pages/images/create-image.mdx
+            icon: fa-solid fa-image
       - section: Account
         contents:
           - page: Account settings
