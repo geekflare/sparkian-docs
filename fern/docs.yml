@@ -66,6 +66,9 @@ navigation:
             icon: fa-solid fa-swatchbook
       - section: Chat
         contents:
+          - page: Auto mode
+            path: docs/pages/chat/auto-mode.mdx
+            icon: fa-solid fa-wand-sparkles
           - page: Multi-model chat
             path: docs/pages/chat/multi-model-chat.mdx
             icon: fa-solid fa-table-columns
@@ -128,6 +131,16 @@ navigation:
           - page: Creating images in chat
             path: docs/pages/images/create-image.mdx
             icon: fa-solid fa-image
+      - section: Video
+        contents:
+          - page: Video studio
+            path: docs/pages/video/video-studio.mdx
+            icon: fa-solid fa-film
+      - section: Audio
+        contents:
+          - page: Audio studio
+            path: docs/pages/audio/audio-studio.mdx
+            icon: fa-solid fa-waveform-lines
       - section: Account
         contents:
           - page: Account settings
