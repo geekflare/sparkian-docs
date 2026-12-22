@@ -38,10 +38,18 @@ Workspace admins can invite members but can't grant the Admin role themselves â€
 
 - **General** - rename the workspace
 - **Members** - manage who has access and their role
-- **Models** - set workspace-wide model defaults:
+- **Models** - set workspace-wide model defaults, council settings, and which models members can use:
   - **Default model** - used when someone starts a new single-model chat. This is [Auto](/auto-mode) unless you choose another model.
-  - **Comparison models** - the models preselected when [multi-model chat](/multi-model-chat) is turned on (up to 5)
+  - **Default image model**, **Default video model**, and **Default audio model** - used when someone starts image, video, or audio generation in chat or in the [Image studio](/image-studio), [Video studio](/video-studio), or [Audio studio](/audio-studio)
+  - **Council settings** - the **Quick** (lite models) and **Advanced** (premium models) presets for [Model Council](/model-council). For each, choose the answering models, whether **Summary** is on, and the **Analysis depth**.
+  - **Saved presets** - extra council presets for your workspace. Use **New preset** to add one.
+  - **Available models** - turn individual models on or off to choose which ones members can start using in this workspace
+- **Brand Kits** - save your brand's voice, visuals, and guidelines to attach to chats. See [Brand Kits](/brand-kits).
 - **Danger zone** - delete the workspace
+
+<Frame caption="Council settings in the workspace's Models tab">
+  <img src="https://cdn.sparkian.com/docs/model-council-workspace.png" alt="Council settings in the workspace's Models tab"/>
+</Frame>
 
 <Note>
 Model access and Spark costs are shared across everyone in a workspace. See [Sparks (credit system)](/sparks) for how usage is priced.
@@ -50,5 +58,6 @@ Model access and Spark costs are shared across everyone in a workspace. See [Spa
 ## Related
 
 - [Projects](/projects)
-- [Multi-model chat](/multi-model-chat)
+- [Model Council](/model-council)
+- [Brand Kits](/brand-kits)
 - [Sparks (credit system)](/sparks)

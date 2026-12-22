@@ -37,6 +37,9 @@ navigation:
           - page: Workspaces
             path: docs/pages/workspaces/overview.mdx
             icon: fa-solid fa-building
+          - page: Brand Kits
+            path: docs/pages/workspaces/brand-kits.mdx
+            icon: fa-solid fa-stamp
       - section: Projects
         contents:
           - page: Projects
@@ -69,9 +72,9 @@ navigation:
           - page: Auto mode
             path: docs/pages/chat/auto-mode.mdx
             icon: fa-solid fa-wand-sparkles
-          - page: Multi-model chat
-            path: docs/pages/chat/multi-model-chat.mdx
-            icon: fa-solid fa-table-columns
+          - page: Model Council
+            path: docs/pages/chat/model-council.mdx
+            icon: fa-solid fa-scale-balanced
           - page: Chat branching
             path: docs/pages/chat/chat-branching.mdx
             icon: fa-solid fa-code-branch
@@ -111,6 +114,9 @@ navigation:
           - page: Prompt enhancer
             path: docs/pages/chat/prompt-enhancer.mdx
             icon: fa-solid fa-wand-magic-sparkles
+          - page: Prompt library
+            path: docs/pages/chat/prompt-library.mdx
+            icon: fa-solid fa-book-bookmark
           - page: Supported file types
             path: docs/pages/chat/supported-file-types.mdx
             icon: fa-solid fa-paperclip
@@ -155,6 +161,9 @@ navigation:
       - section: Changelog
         contents:
           - changelog: docs/changelog
+redirects:
+  - source: /multi-model-chat
+    destination: /model-council
 navbar-links:
   - type: filled
     text: Login

@@ -1,0 +1,111 @@
+---
+title: Model Council
+subtitle: Ask several models at once, then compare their answers or get one combined summary.
+slug: model-council
+---
+
+**Model Council** sends one message to several models at once. You choose how the answers come back with the **Summary** switch:
+
+- **Summary off: Multi-model chat.** Each model answers in its own column, side by side, so you can compare them yourself. This is the Multi-model chat from before.
+- **Summary on: Council mode.** You still get every model's answer, plus one combined summary of where they agree, where they differ, and what's missing.
+
+<Note>
+**Multi-model chat** is now part of Model Council. If you're looking for it, turn on Model Council and leave **Summary** off.
+</Note>
+
+## Turning it on
+
+Open the model picker and toggle **Model Council**. You can also open the **+** (Add tools and actions) menu and choose **Model Council** to pick a preset directly.
+
+<Frame caption="The Model Council toggle in the model picker">
+  <img src="https://cdn.sparkian.com/docs/model-council-picker.png" alt="The Model Council toggle in the model picker"/>
+</Frame>
+
+Turning it on adds the council controls above and below the message box.
+
+<Frame caption="The council controls in the message box">
+  <img src="https://cdn.sparkian.com/docs/model-council-composer.png" alt="The council controls in the message box"/>
+</Frame>
+
+## Choosing the models
+
+A set of models is preselected for you. Switch between the presets above the message box:
+
+- **Quick** — a set of lite models, for fast answers that use fewer Sparks
+- **Advanced** — a set of premium models, for harder questions
+- **Custom** — your own combination of models
+
+Use the **+** next to the models to add one, or the **x** on a model to remove it. The starting models for **Quick** and **Advanced** come from your [workspace's council settings](/workspaces).
+
+To keep a combination you like, open the Model Council panel, set it up, and choose **Save as preset**.
+
+## Council settings
+
+Click **Model Council** in the message box to open the panel.
+
+<Frame caption="Analysis depth and Summary">
+  <img src="https://cdn.sparkian.com/docs/model-council-settings.png" alt="The Model Council panel"/>
+</Frame>
+
+- **Analysis depth** — how detailed each model's answer should be: **Auto**, **Brief**, **Standard**, or **Deep**. It works with Summary on or off.
+- **Summary** — combines the answers into one response with agreements, differences, and useful insights. When it's off, each model's answer is shown separately.
+- **Save as preset** — save the current models and settings as a preset you can reuse.
+
+The gear icon opens the council settings for your [workspace](/workspaces).
+
+## Multi-model chat (Summary off)
+
+With **Summary** off, each model gets its own column with independent controls:
+
+<Frame caption="Side-by-side model responses">
+  <img src="https://cdn.sparkian.com/docs/model-council-responses.png" alt="Side-by-side model responses"/>
+</Frame>
+
+- **Copy** or **Download** a response individually
+- **Retry this model** to regenerate just that response
+- **Delete response** of specific model
+- **Hide response** to collapse a column without removing it
+- **Expand to full width** to focus on one response
+- **Compare with another model** to add a model to the set mid-conversation
+- **Make this the primary response** to designate which response the conversation continues from if you switch back to single-model chat
+
+These per-column actions are the council version of the standard [chat response actions](/chat-response-actions).
+
+## Council mode (Summary on)
+
+With **Summary** on, each model still answers in its own column. Below them, a separate model writes a summary that includes:
+
+- A table showing which findings each model made, so you can see at a glance where they agree
+- The **decisive trade-off** between the approaches
+- **Unresolved differences** between the answers
+- Any **gap** that none of the answers covered
+
+<Frame caption="A council summary below the model answers">
+  <img src="https://cdn.sparkian.com/docs/model-council-summary.png" alt="A council summary below the model answers"/>
+</Frame>
+
+The summary model is shown on the **Summary** label, and you can change it from the Summary chip in the message box.
+
+## Model Council vs Multi-model chat
+
+Model Council is the feature, and Multi-model chat is one way of using it.
+
+| | Multi-model chat | Council mode |
+| --- | --- | --- |
+| **Summary switch** | Off | On |
+| **What you get** | Each model's answer in its own column | The same columns, plus a combined summary |
+| **Best for** | Reading and comparing the answers yourself | A quick read on where the models agree and differ |
+| **Sparks** | Each model's response | Each model's response, plus the summary |
+
+You can switch between them at any time, even in the same chat, by turning **Summary** on or off before you send your next message.
+
+## Sparks
+
+Each model in the council charges its own Sparks. With **Summary** on, the summary is one more response, so it adds to the cost. See [Sparks (credit system)](/sparks).
+
+## Related
+
+- [Chat response actions](/chat-response-actions)
+- [Chat branching](/chat-branching)
+- [Workspaces](/workspaces)
+- [Sparks (credit system)](/sparks)
